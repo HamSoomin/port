@@ -2,21 +2,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 * {
     box-sizing: border-box;
+    font-family: "Playfair Display", serif;
 }
 
 body {
     background-color: #97ada6;
-    font-family: "Playfair Display", serif;
     color: #333;
     margin: 0;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
+    cursor: auto;
 }
 
 .main {
     position: relative;
     width: 100%;
-    height: 100vh;
-    display: flex;
+    height: auto;
+    display: block;
 }
 
 .menuBtn{
@@ -36,4 +38,29 @@ body {
 
 .pageAbout {
     text-align: left;
+}
+
+.star {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    color: #fff4d6;
+    font-family: Arial, sans-serif;
+    line-height: 1;
+    animation: starFall 2s ease-out forwards;
+}
+
+@keyframes starFall {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translate(var(--moveX), var(--moveY))
+            rotate(var(--rotate))
+            scale(0);
+    }
 }

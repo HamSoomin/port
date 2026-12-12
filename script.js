@@ -61,10 +61,10 @@ document.addEventListener('mousemove', (event) => {
         starShapes[Math.floor(Math.random() * starShapes.length)];
     star.style.left = event.clientX + 'px';
     star.style.top = event.clientY + 'px';
-    const size = Math.random() * 12 + 5;
+    const size = Math.random() * 18 + 5;
     star.style.fontSize = size + 'px';
-    const moveX = (Math.random() - 0.5) * 90;
-    const moveY = Math.random() * 80 + 25;
+    const moveX = (Math.random() - 0.5) * 180;
+    const moveY = Math.random() * 80 + 85;
     const rotate = Math.random() * 180 - 90;
     star.style.setProperty('--moveX', moveX + 'px');
     star.style.setProperty('--moveY', moveY + 'px');
